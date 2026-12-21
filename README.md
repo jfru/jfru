@@ -6,4 +6,4 @@ Live products:
 - [Global Jewish Policy Watch](https://gjpw.org): country-level signals on how governments treat their Jewish citizens, covering 195 countries.
 - [Birds](https://birds-nyc.com): a live-music room in New York's West Village. I built and run the site with my partners.
 
-I use Grok Bot every day to run all of this.
+
